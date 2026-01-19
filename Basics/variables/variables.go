@@ -7,7 +7,7 @@ var globalname string = "balam balam" // this is global variable & it is only de
 func main(){
 	
 
-	// 1st way to intialize variable
+	//  way to intialize variable
 	var name string = "hitesh"
 	var age int = 21
 	var balance = 10
@@ -34,3 +34,4 @@ func main(){
 	)
 
 }
+
