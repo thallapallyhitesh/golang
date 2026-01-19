@@ -19,5 +19,18 @@ func main(){
 
 
 	//constants
+	const pi = 3.14
+	fmt.Print(pi)
+
+	// assign multiple values
+	const(
+		monday=1
+		tuesday=2
+		wednesday=3
+		thursday=4
+		friday=5
+		saturday int=6
+		sunday int=7
+	)
 
 }
